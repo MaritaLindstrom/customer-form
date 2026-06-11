@@ -39,16 +39,16 @@
 <style>
 	.page-shell {
 		max-width: 900px;
-		margin: 2rem auto;
-		padding: 1rem;
+		margin: var(--spacing-lg) auto;
+		padding: var(--spacing-md);
 	}
 
 	header {
 		display: flex;
 		align-items: center;
 		justify-content: space-between;
-		gap: 1rem;
-		margin-bottom: 1.5rem;
+		gap: var(--spacing-md);
+		margin-bottom: var(--spacing-lg);
 	}
 
 	h1 {
@@ -58,9 +58,9 @@
 
 	.login-link {
 		font-weight: 600;
-		color: #0c4a6e;
+		color: var(--color-primary);
 		text-decoration: none;
-		border: 1px solid #0c4a6e;
+		border: 1px solid var(--color-primary);
 		padding: 0.55rem 1rem;
 		border-radius: 999px;
 	}
@@ -71,9 +71,9 @@
 
 	.logout-link {
 		font-weight: 600;
-		color: #0c4a6e;
+		color: var(--color-primary);
 		background: none;
-		border: 1px solid #0c4a6e;
+		border: 1px solid var(--color-primary);
 		padding: 0.55rem 1rem;
 		border-radius: 999px;
 		cursor: pointer;
@@ -91,23 +91,23 @@
 	p {
 		max-width: 640px;
 		line-height: 1.6;
-		margin: 0 0 2rem;
+		margin: 0 0 var(--spacing-lg);
 	}
 
 	.grid {
 		display: grid;
-		gap: 1.2rem;
+		gap: var(--spacing-lg);
 		grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
 	}
 
 	.card {
 		display: block;
-		padding: 1.5rem;
-		border: 1px solid #e2e8f0;
-		border-radius: 18px;
+		padding: var(--spacing-lg);
+		border: 1px solid var(--color-border-subtle);
+		border-radius: var(--border-radius);
 		text-decoration: none;
 		color: inherit;
-		background: #fff;
+		background: var(--color-background);
 		transition: transform 150ms ease, box-shadow 150ms ease;
 	}
 
@@ -118,7 +118,7 @@
 
 	.card h2 {
 		margin: 0 0 0.75rem;
-		font-size: 1.25rem;
+		font-size: var(--font-size-lg);
 	}
 
 	.card p {

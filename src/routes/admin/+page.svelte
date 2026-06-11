@@ -53,18 +53,18 @@
 <style>
 	main {
 		max-width: 860px;
-		margin: 2rem auto;
-		padding: 1rem;
+		margin: var(--spacing-lg) auto;
+		padding: var(--spacing-md);
 	}
 
 	.breadcrumbs {
-		margin-bottom: 1rem;
+		margin-bottom: var(--spacing-md);
 	}
 
 	.breadcrumbs a {
-		color: #0c4a6e;
+		color: var(--color-primary);
 		text-decoration: none;
-		font-size: 0.95rem;
+		font-size: var(--font-size-base);
 	}
 
 	.breadcrumbs a:hover {
@@ -74,13 +74,13 @@
 	table {
 		width: 100%;
 		border-collapse: collapse;
-		margin-top: 1rem;
+		margin-top: var(--spacing-md);
 	}
 
 	th,
 	td {
-		padding: 0.85rem 0.75rem;
-		border: 1px solid #ddd;
+		padding: var(--spacing-sm) var(--spacing-md);
+		border: 1px solid var(--color-border-subtle);
 		text-align: left;
 	}
 

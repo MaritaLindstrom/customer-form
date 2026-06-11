@@ -77,39 +77,35 @@
 <style>
 	main {
 		max-width: 520px;
-		margin: 2rem auto;
-		padding: 1rem;
+		margin: var(--spacing-lg) auto;
+		padding: var(--spacing-md);
 	}
 
 	label {
 		display: grid;
-		gap: 0.4rem;
-		margin-bottom: 1rem;
+		gap: var(--spacing-xs);
+		margin-bottom: var(--spacing-md);
 	}
 
-	input {
+	input,
+	select {
 		width: 100%;
-		padding: 0.75rem;
-		border: 1px solid #ccc;
-		border-radius: 8px;
+		padding: var(--spacing-sm);
+		border: 1px solid var(--color-border-subtle);
+		border-radius: var(--border-radius);
 		font: inherit;
 	}
 
 	select {
-		width: 100%;
-		padding: 0.75rem;
-		border: 1px solid #ccc;
-		border-radius: 8px;
-		font: inherit;
-		background-color: white;
+		background-color: var(--color-background);
 	}
 
 	button {
-		padding: 0.9rem 1.2rem;
+		padding: var(--spacing-sm) var(--spacing-lg);
 		border: none;
-		border-radius: 8px;
-		background: #111;
-		color: white;
+		border-radius: var(--border-radius);
+		background: var(--color-primary);
+		color: var(--color-background);
 		font: inherit;
 		cursor: pointer;
 	}
@@ -119,13 +115,13 @@
 	}
 
 	.breadcrumbs {
-		margin-bottom: 1.5rem;
+		margin-bottom: var(--spacing-lg);
 	}
 
 	.breadcrumbs a {
-		color: #0c4a6e;
+		color: var(--color-primary);
 		text-decoration: none;
-		font-size: 0.95rem;
+		font-size: var(--font-size-base);
 	}
 
 	.breadcrumbs a:hover {
@@ -135,6 +131,6 @@
 	.field-error {
 		margin: 0.25rem 0 1rem;
 		color: #991b1b;
-		font-size: 0.95rem;
+		font-size: var(--font-size-base);
 	}
 </style>
