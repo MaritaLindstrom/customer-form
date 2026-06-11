@@ -1,6 +1,10 @@
 <script lang="ts">
-	const { data } = $props() as {
+	let { data } = $props() as {
 		data: {
+			countries: Array<{
+				name: string;
+				code: string;
+			}>;
 			success?: boolean;
 			errors?: {
 				name?: string;
@@ -14,6 +18,12 @@
 			};
 		};
 	};
+
+	function countryCodeToFlag(code: string): string {
+		return [...code]
+			.map((c) => String.fromCodePoint(c.charCodeAt(0) + 127397))
+			.join('');
+	}
 </script>
 
 <main>
@@ -47,7 +57,14 @@
 
 		<label>
 			<span>Country</span>
-			<input type="text" name="country" value={data?.values?.country ?? ''} required />
+			<select name="country" value={data?.values?.country ?? ''} required>
+				<option value="">-- Select a country --</option>
+				{#each data?.countries ?? [] as country (country.code)}
+					<option value={country.name}>
+						{countryCodeToFlag(country.code)} {country.name}
+					</option>
+				{/each}
+			</select>
 		</label>
 		{#if data?.errors?.country}
 			<p class="field-error">{data.errors.country}</p>
@@ -76,6 +93,15 @@
 		border: 1px solid #ccc;
 		border-radius: 8px;
 		font: inherit;
+	}
+
+	select {
+		width: 100%;
+		padding: 0.75rem;
+		border: 1px solid #ccc;
+		border-radius: 8px;
+		font: inherit;
+		background-color: white;
 	}
 
 	button {
