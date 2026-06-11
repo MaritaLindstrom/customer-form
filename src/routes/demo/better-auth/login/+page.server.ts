@@ -5,9 +5,6 @@ import { auth } from '$lib/server/auth';
 import { APIError } from 'better-auth/api';
 
 export const load: PageServerLoad = (event) => {
-	if (event.locals.user) {
-		return redirect(302, '/demo/better-auth');
-	}
 	return {};
 };
 
@@ -32,7 +29,7 @@ export const actions: Actions = {
 			return fail(500, { message: 'Unexpected error' });
 		}
 
-		return redirect(302, '/demo/better-auth');
+		return redirect(302, '/');
 	},
 	signUpEmail: async (event) => {
 		const formData = await event.request.formData();
@@ -56,6 +53,6 @@ export const actions: Actions = {
 			return fail(500, { message: 'Unexpected error' });
 		}
 
-		return redirect(302, '/demo/better-auth');
+		return redirect(302, '/');
 	},
 };

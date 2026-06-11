@@ -15,6 +15,13 @@
       "when": 1781177078796,
       "tag": "0001_aberrant_namor",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1781178286423,
+      "tag": "0002_amusing_satana",
+      "breakpoints": true
     }
   ]
 }

@@ -5,6 +5,10 @@
 	let { form }: { form: ActionData } = $props();
 </script>
 
+<nav class="breadcrumbs">
+	<a href="/">← Home</a>
+</nav>
+
 <h1>Login</h1>
 <form method="post" action="?/signInEmail" use:enhance>
 	<label>
